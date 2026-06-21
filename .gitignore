@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch weights / checkpoints
+*.pth
+*.pt
+
+# Datasets
+AiArtData/
+RealArt/
+
+# Visualizations / plots
+*.png
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
